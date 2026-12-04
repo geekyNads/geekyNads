@@ -12,7 +12,7 @@ geekynads@github
 -----------------------------------------
 name     : Likhit Midithana
 role     : Founder @ <a href="https://dealfeed.tech">DealFeed</a>
-status   : DealFeed waitlist is open
+status   : DealFeed is open to play !
 past     : Co-Founder @ Verseoid (closed)
 work     : SWE Intern @ Akiya 2.0 (Tokyo)
 study    : B.E. CSE @ DSCE (2025-2029)
