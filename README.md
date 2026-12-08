@@ -18,6 +18,7 @@ work     : SWE Intern @ Akiya 2.0 (Tokyo)
 study    : B.E. CSE @ DSCE (2025-2029)
 location : Bengaluru, India
 focus    : Builder . Open Source . AI
+Goal     : Aspiring to be a Cracked Engineer 
 learning : Advanced JavaScript &amp; TypeScript
 site     : <a href="https://likhitgeekynads.vercel.app/">likhitgeekynads.vercel.app</a>
 -----------------------------------------
