@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/GeekyNads-intro.svg" width="100%" alt="GeekyNads intro: Likhit Midithana, founder of DealFeed">
+  <img src="assets/geekynads.svg" width="100%" alt="GeekyNads intro: Likhit Midithana, founder of DealFeed">
 </p>
 
 <div align="center">
